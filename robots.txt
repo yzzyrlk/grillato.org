@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://grillato.vercel.app/sitemap.xml
+
